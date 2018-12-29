@@ -1,1 +1,0 @@
-Ad-Thor knowledge center
